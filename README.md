@@ -77,3 +77,32 @@ python make_figures.py
 - Data-quality profiling: format, missing-value, duplicate and business-logic checks
 - Aggregating results into a reproducible summary artefact
 - Clear visual communication with matplotlib
+
+
+## About Me
+
+I am a CISC7204 student developing practical skills in Python programming, data analysis, data cleaning, and visualization. I am interested in solving real-world data quality problems through reproducible analysis.
+
+## Research Question
+
+What are the major data quality problems in the order-event dataset, and which types of business-rule violations occur most frequently?
+
+## Dataset Source and Responsible Sharing
+
+The dataset was provided through the CISC7204 course materials for Project 01. It contains 9,888,621 order-event records across eight CSV files. The original dataset is not included in this public repository. Access and reuse are subject to the applicable course data-sharing conditions.
+
+## Limitations
+
+The analysis relies on predefined data quality checks and business rules. Records that pass all checks may still contain undetected problems. The findings are specific to the supplied dataset and may not generalize to other transaction systems.
+
+## Future Improvements
+
+Future work could include automated validation tests, improved memory efficiency, and more detailed visualizations of data quality problems.
+
+## Project Repository
+
+[View the project source code and documentation](https://github.com/wangsixuan-mc664943/data-science-project)
+
+## Project Status
+
+Completed: data quality analysis, summary statistics, visualizations, and project documentation.
