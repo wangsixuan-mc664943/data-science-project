@@ -2,6 +2,14 @@
 
 Author: Wang Sixuan (mc664943) · Course: CISC7204 · Project 01
 
+## About Me
+
+I am a CISC7204 student developing practical skills in Python programming, data analysis, data cleaning, and visualization. I am interested in solving real-world data quality problems through reproducible analysis.
+
+## Research Question
+
+What are the major data quality problems in the order-event dataset, and which types of business-rule violations occur most frequently?
+
 ## Overview
 
 This project audits an **order-event log of 9,888,621 events** (8 CSV files, 18 columns,
@@ -78,14 +86,6 @@ python make_figures.py
 - Aggregating results into a reproducible summary artefact
 - Clear visual communication with matplotlib
 
-
-## About Me
-
-I am a CISC7204 student developing practical skills in Python programming, data analysis, data cleaning, and visualization. I am interested in solving real-world data quality problems through reproducible analysis.
-
-## Research Question
-
-What are the major data quality problems in the order-event dataset, and which types of business-rule violations occur most frequently?
 
 ## Dataset Source and Responsible Sharing
 
